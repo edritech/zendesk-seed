@@ -1,0 +1,318 @@
+{
+  "categories": [
+    {
+      "name": "Getting Started",
+      "description": "Basics to get you up and running.",
+      "sections": [
+        {
+          "name": "Welcome",
+          "description": "Start here.",
+          "articles": [
+            {
+              "title": "Welcome to our Help Center",
+              "body_markdown": "## Welcome\n\nThis is a seeded article created via the Zendesk API.\n\n- Tip: Edit this content in Guide once created.\n",
+              "labels": ["seeded", "getting-started"]
+            },
+            {
+              "title": "Account basics",
+              "body_markdown": "## Account basics\n\n- Create your profile\n- Verify your email\n- Set your preferences\n"
+            },
+            {
+              "title": "Navigation overview",
+              "body_html": "<h2>Navigation overview</h2><p>Here’s how to get around.</p><ul><li><strong>Home</strong>: recent updates</li><li><strong>Settings</strong>: manage your account</li><li><strong>Support</strong>: contact us</li></ul><p><em>Tip:</em> Use the search bar at the top to find articles quickly.</p>"
+            },
+            {
+              "title": "Quickstart: 5-minute setup",
+              "body_markdown": "## Quickstart: 5-minute setup\n\n1. Create your profile\n2. Invite one teammate\n3. Connect an integration\n4. Enable notifications\n5. Bookmark this Help Center\n",
+              "labels": ["quickstart", "seeded"]
+            },
+            {
+              "title": "Where to find help",
+              "body_html": "<h2>Where to find help</h2><p>Use these channels depending on your need:</p><ul><li><strong>Help Center</strong> for how-to guidance</li><li><strong>Support</strong> for account issues</li><li><strong>Status</strong> for outages</li></ul><div style=\"border:1px solid #e5e7eb;border-radius:10px;padding:12px;background:#f9fafb;\"><strong>Tip:</strong> Include screenshots and timestamps when contacting support.</div>",
+              "labels": ["support", "seeded"]
+            }
+          ]
+        },
+        {
+          "name": "Setup",
+          "description": "Initial configuration and first steps.",
+          "articles": [
+            {
+              "title": "Set up your profile",
+              "body_markdown": "## Set up your profile\n\n1. Open **Settings**\n2. Update your name and photo\n3. Save changes\n"
+            },
+            {
+              "title": "Connect integrations",
+              "body_html": "<h2>Connect integrations</h2><p>Integrations help automate your workflow.</p><ol><li>Go to <strong>Settings</strong> → <strong>Integrations</strong></li><li>Select an integration</li><li>Authorize access</li></ol><div style=\"border:1px solid #ddd;padding:12px;border-radius:8px;background:#fafafa;\"><strong>Note:</strong> Some integrations require admin permissions.</div>"
+            },
+            {
+              "title": "Invite teammates",
+              "body_markdown": "## Invite teammates\n\nInvite teammates so you can collaborate.\n\n- Add email addresses\n- Choose roles\n- Send invites\n"
+            },
+            {
+              "title": "First checklist",
+              "body_html": "<h2>First checklist</h2><table><thead><tr><th>Task</th><th>Owner</th><th>Done</th></tr></thead><tbody><tr><td>Create profile</td><td>You</td><td>⬜</td></tr><tr><td>Invite teammates</td><td>Admin</td><td>⬜</td></tr><tr><td>Enable notifications</td><td>You</td><td>⬜</td></tr></tbody></table><p>Print this list or copy it into your tracker.</p>"
+            },
+            {
+              "title": "Enable notifications",
+              "body_markdown": "## Enable notifications\n\nChoose what you want to be notified about.\n\n- Product updates\n- Account activity\n- Replies and mentions\n"
+            },
+            {
+              "title": "Set your timezone",
+              "body_markdown": "## Set your timezone\n\nYour timezone affects timestamps in reports and exports.\n\n1. Open **Settings**\n2. Select **Timezone**\n3. Save\n"
+            },
+            {
+              "title": "Customize your profile page",
+              "body_html": "<h2>Customize your profile page</h2><p>You can personalize how you appear to teammates.</p><ul><li>Add a profile photo</li><li>Set a display name</li><li>Write a short bio</li></ul><p><em>Keep it professional and recognizable.</em></p>"
+            },
+            {
+              "title": "Notifications: best practices",
+              "body_markdown": "## Notifications: best practices\n\n- Start with fewer notifications\n- Add what you actually act on\n- Review settings monthly\n"
+            },
+            {
+              "title": "Troubleshooting setup issues",
+              "body_markdown": "## Troubleshooting setup issues\n\nIf setup isn’t saving:\n\n- Refresh and try again\n- Check your permissions\n- Try another browser\n"
+            }
+          ]
+        },
+        {
+          "name": "Billing",
+          "description": "Plans, invoices, and payments.",
+          "articles": [
+            {
+              "title": "Change your plan",
+              "body_markdown": "## Change your plan\n\nTo change plans:\n\n1. Go to **Billing**\n2. Choose a plan\n3. Confirm\n"
+            },
+            {
+              "title": "Update payment method",
+              "body_html": "<h2>Update payment method</h2><p>We accept major cards and supported digital wallets.</p><ol><li>Open <strong>Billing</strong></li><li>Select <strong>Payment method</strong></li><li>Update and save</li></ol><p>If you see an error, double-check billing address details.</p>"
+            },
+            {
+              "title": "Download invoices",
+              "body_markdown": "## Download invoices\n\nYou can download invoices as PDF from <strong>Billing → Invoices</strong>.\n"
+            },
+            {
+              "title": "Billing FAQ",
+              "body_markdown": "## Billing FAQ\n\n**When are cards charged?**\n\nAt the start of each billing cycle.\n\n**Can I get a receipt?**\n\nYes—download invoices from Billing.\n"
+            },
+            {
+              "title": "Update billing address",
+              "body_html": "<h2>Update billing address</h2><p>To update the billing address used on invoices:</p><ol><li>Open <strong>Billing</strong></li><li>Choose <strong>Company details</strong></li><li>Update address fields</li><li>Save</li></ol>"
+            },
+            {
+              "title": "Refund policy overview",
+              "body_markdown": "## Refund policy overview\n\nRefund eligibility depends on your plan and contract.\n\nContact support with your invoice number for review.\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Troubleshooting",
+      "description": "Common issues and how to fix them.",
+      "sections": [
+        {
+          "name": "Known Issues",
+          "articles": [
+            {
+              "title": "If something isn’t working",
+              "body_markdown": "Try these steps:\n\n1. Refresh\n2. Clear cache\n3. Contact support\n"
+            },
+            {
+              "title": "App is slow",
+              "body_markdown": "## App is slow\n\n- Check your connection\n- Close unused tabs\n- Try an incognito window\n"
+            },
+            {
+              "title": "Can’t log in",
+              "body_html": "<h2>Can’t log in</h2><p>Try the steps below:</p><ol><li>Reset your password</li><li>Confirm you’re using the correct email</li><li>Check for SSO requirements</li></ol><div style=\"border-left:4px solid #f59e0b;padding:10px 12px;background:#fffbeb;\"><strong>SSO users:</strong> You may need to sign in via your identity provider.</div>"
+            },
+            {
+              "title": "Emails not arriving",
+              "body_markdown": "## Emails not arriving\n\n- Check spam/junk\n- Verify your email address\n- Ask your IT team to allowlist our sending domain\n"
+            },
+            {
+              "title": "Browser compatibility",
+              "body_markdown": "## Browser compatibility\n\nIf you hit UI issues, try:\n\n- Latest Chrome / Edge\n- Latest Firefox\n\nAvoid outdated browsers.\n"
+            },
+            {
+              "title": "Stuck loading screen",
+              "body_html": "<h2>Stuck loading screen</h2><p>If the app never finishes loading:</p><ol><li>Hard refresh</li><li>Disable extensions (especially ad blockers)</li><li>Try an incognito window</li></ol><p>If the issue persists, capture console logs.</p>"
+            },
+            {
+              "title": "Mobile issues",
+              "body_markdown": "## Mobile issues\n\n- Update the app\n- Re-login\n- Check OS version compatibility\n"
+            }
+          ]
+        },
+        {
+          "name": "How to diagnose",
+          "description": "Collect details before contacting support.",
+          "articles": [
+            {
+              "title": "Capture console logs",
+              "body_markdown": "## Capture console logs\n\n1. Open DevTools\n2. Go to **Console**\n3. Reproduce the issue\n4. Copy errors and timestamps\n"
+            },
+            {
+              "title": "Record reproduction steps",
+              "body_markdown": "## Record reproduction steps\n\nInclude:\n\n- What you clicked\n- Expected vs actual result\n- Frequency\n- Screenshots if possible\n"
+            },
+            {
+              "title": "Check service status",
+              "body_html": "<h2>Check service status</h2><p>Before troubleshooting further, confirm whether there is an outage.</p><ul><li>Check your status page (if available)</li><li>Ask teammates if they see the same issue</li></ul><p>If there’s an incident, wait for recovery before retrying.</p>"
+            },
+            {
+              "title": "Clear cache safely",
+              "body_html": "<h2>Clear cache safely</h2><p>Clearing cache can resolve UI glitches.</p><h3>Recommended</h3><ul><li>Hard refresh</li><li>Clear site data for this domain only</li></ul><h3>Avoid</h3><ul><li>Clearing all browser data unless necessary</li></ul>"
+            },
+            {
+              "title": "Collect a HAR file",
+              "body_markdown": "## Collect a HAR file\n\nA HAR file captures network requests.\n\n1. Open DevTools → Network\n2. Preserve log\n3. Reproduce the issue\n4. Export HAR\n"
+            },
+            {
+              "title": "What to include in a support ticket",
+              "body_html": "<h2>What to include in a support ticket</h2><ul><li><strong>Summary</strong> (one sentence)</li><li><strong>Steps</strong> to reproduce</li><li><strong>Expected</strong> vs <strong>actual</strong></li><li><strong>Time</strong> (with timezone)</li><li><strong>Screenshots</strong> and console logs</li></ul>"
+            },
+            {
+              "title": "Check permissions quickly",
+              "body_markdown": "## Check permissions quickly\n\nIf you suspect a permission issue:\n\n- Confirm your role\n- Ask an admin to verify access\n- Retry after changes\n"
+            }
+          ]
+        },
+        {
+          "name": "Errors and messages",
+          "articles": [
+            {
+              "title": "Common error codes",
+              "body_html": "<h2>Common error codes</h2><table><thead><tr><th>Code</th><th>Meaning</th><th>What to do</th></tr></thead><tbody><tr><td>401</td><td>Unauthorized</td><td>Log in again</td></tr><tr><td>403</td><td>Forbidden</td><td>Check permissions</td></tr><tr><td>429</td><td>Rate limited</td><td>Wait and retry</td></tr></tbody></table>"
+            },
+            {
+              "title": "Something went wrong banner",
+              "body_markdown": "## “Something went wrong” banner\n\n- Refresh the page\n- Try again after 1–2 minutes\n- If it persists, collect console logs and contact support\n"
+            },
+            {
+              "title": "Attachment upload failed",
+              "body_markdown": "## Attachment upload failed\n\n- Check file size limits\n- Try a different browser\n- Rename the file (avoid special characters)\n"
+            },
+            {
+              "title": "Permissions denied",
+              "body_html": "<h2>Permissions denied</h2><p>This usually means your role doesn’t include access.</p><ul><li>Confirm which role you have</li><li>Ask an admin to grant access</li></ul><div style=\"border:1px solid #e5e7eb;border-radius:8px;padding:12px;background:#f9fafb;\"><strong>Admin tip:</strong> Check team membership and feature flags.</div>"
+            },
+            {
+              "title": "Session expired",
+              "body_markdown": "## Session expired\n\nIf you see a session expired message:\n\n1. Refresh\n2. Log in again\n3. If it repeats, clear site cookies for this domain\n"
+            },
+            {
+              "title": "Rate limited (429)",
+              "body_html": "<h2>Rate limited (429)</h2><p>You’re making requests too quickly.</p><ul><li>Wait a few seconds and retry</li><li>Reduce parallel actions</li></ul><div style=\"border-left:4px solid #60a5fa;padding:10px 12px;background:#eff6ff;\"><strong>Tip:</strong> Add backoff and retry logic in automation.</div>"
+            },
+            {
+              "title": "Unexpected logout",
+              "body_markdown": "## Unexpected logout\n\n- Check if your browser is clearing cookies\n- Disable privacy extensions temporarily\n- Confirm system clock accuracy\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Product Guides",
+      "description": "Deep dives and best practices.",
+      "sections": [
+        {
+          "name": "Workflows",
+          "articles": [
+            {
+              "title": "Recommended workflow",
+              "body_markdown": "## Recommended workflow\n\n1. Start with a small pilot\n2. Document decisions\n3. Roll out gradually\n"
+            },
+            {
+              "title": "Keyboard shortcuts",
+              "body_html": "<h2>Keyboard shortcuts</h2><p>These shortcuts can speed up your work.</p><ul><li><kbd>Ctrl</kbd> + <kbd>K</kbd>: search</li><li><kbd>Ctrl</kbd> + <kbd>/</kbd>: open help</li></ul><p><em>Note:</em> Shortcuts may differ on macOS.</p>"
+            },
+            {
+              "title": "Naming conventions",
+              "body_markdown": "## Naming conventions\n\nUse consistent names so everyone can find things.\n\n- Prefer short, descriptive names\n- Avoid ambiguous acronyms\n"
+            },
+            {
+              "title": "Automation tips",
+              "body_markdown": "## Automation tips\n\n- Automate repetitive steps\n- Add guardrails\n- Monitor outcomes\n"
+            },
+            {
+              "title": "Workflow templates",
+              "body_html": "<h2>Workflow templates</h2><p>Use templates to standardize work.</p><table><thead><tr><th>Template</th><th>Use case</th></tr></thead><tbody><tr><td>Weekly review</td><td>Recurring checks</td></tr><tr><td>Incident response</td><td>Outages and escalations</td></tr><tr><td>Onboarding</td><td>New teammate setup</td></tr></tbody></table>"
+            },
+            {
+              "title": "Avoiding busywork",
+              "body_markdown": "## Avoiding busywork\n\n- Define “done” clearly\n- Automate the rest\n- Say no to low-impact tasks\n"
+            },
+            {
+              "title": "Hand-offs and ownership",
+              "body_markdown": "## Hand-offs and ownership\n\nWhen handing off work:\n\n- Share context\n- Link relevant docs\n- Confirm next steps\n"
+            },
+            {
+              "title": "Checklist: launching a change",
+              "body_html": "<h2>Checklist: launching a change</h2><ol><li>Define success criteria</li><li>Notify stakeholders</li><li>Roll out in stages</li><li>Monitor metrics</li><li>Write a short postmortem if needed</li></ol>"
+            }
+          ]
+        },
+        {
+          "name": "Security",
+          "articles": [
+            {
+              "title": "Security overview",
+              "body_html": "<h2>Security overview</h2><p>We follow best practices to protect data.</p><h3>Key concepts</h3><ul><li>Least privilege</li><li>Auditability</li><li>Secure defaults</li></ul>"
+            },
+            {
+              "title": "Reset your password",
+              "body_markdown": "## Reset your password\n\n1. Click **Forgot password**\n2. Check your email\n3. Set a new password\n"
+            },
+            {
+              "title": "Two-factor authentication",
+              "body_markdown": "## Two-factor authentication\n\nEnable 2FA for better account security.\n"
+            },
+            {
+              "title": "Secure API usage",
+              "body_markdown": "## Secure API usage\n\n- Use least-privilege tokens\n- Rotate credentials regularly\n- Store secrets in a vault\n"
+            },
+            {
+              "title": "Recognize phishing attempts",
+              "body_html": "<h2>Recognize phishing attempts</h2><ul><li>Unexpected login links</li><li>Urgent payment requests</li><li>Suspicious sender domains</li></ul><p>If unsure, do not click—report it.</p>"
+            },
+            {
+              "title": "SSO basics",
+              "body_markdown": "## SSO basics\n\nSingle sign-on allows centralized authentication.\n\nContact your admin to configure SSO.\n"
+            }
+          ]
+        },
+        {
+          "name": "Reporting",
+          "articles": [
+            {
+              "title": "Reports overview",
+              "body_markdown": "## Reports overview\n\nReports help you understand usage and performance.\n"
+            },
+            {
+              "title": "Export data",
+              "body_html": "<h2>Export data</h2><p>You can export data as CSV for analysis.</p><ol><li>Open <strong>Reports</strong></li><li>Select a report</li><li>Choose <strong>Export</strong></li></ol>"
+            },
+            {
+              "title": "Metrics glossary",
+              "body_html": "<h2>Metrics glossary</h2><dl><dt>Active users</dt><dd>Unique users who used the product in a time period.</dd><dt>Retention</dt><dd>Users who return after first use.</dd></dl>"
+            },
+            {
+              "title": "Report scheduling",
+              "body_markdown": "## Report scheduling\n\nIf scheduling is available:\n\n- Choose recipients\n- Pick frequency\n- Set a consistent time\n"
+            },
+            {
+              "title": "Interpreting trends",
+              "body_html": "<h2>Interpreting trends</h2><p>When a metric changes, ask:</p><ol><li>Is it a measurement change?</li><li>Is it seasonality?</li><li>Did we ship something?</li></ol><p>Validate with multiple sources.</p>"
+            },
+            {
+              "title": "Export troubleshooting",
+              "body_markdown": "## Export troubleshooting\n\nIf exports fail:\n\n- Try a smaller date range\n- Check permissions\n- Retry after a few minutes\n"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
